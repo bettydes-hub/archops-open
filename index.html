@@ -4,21 +4,47 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Open ArchOps in Expo Go</title>
-  <meta http-equiv="refresh" content="0;url=exp://u.expo.dev/15cc1793-421e-431a-ac7d-1bb7b39e4472?runtime-version=1.0.0&channel-name=preview" />
   <style>
-    body { font-family: -apple-system, system-ui, sans-serif; margin: 0; min-height: 100vh; display: grid; place-items: center; background: #111; color: #fff; padding: 24px; text-align: center; }
-    a.btn { display: inline-block; margin-top: 20px; padding: 16px 28px; background: #fff; color: #111; text-decoration: none; font-size: 18px; font-weight: 600; border-radius: 12px; }
-    p { opacity: 0.75; line-height: 1.4; max-width: 28rem; }
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 28rem;
+      margin: 3rem auto;
+      padding: 0 1.25rem;
+      line-height: 1.45;
+      color: #111;
+    }
+    a.btn {
+      display: block;
+      text-align: center;
+      background: #111;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.9rem 1rem;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      margin: 1.25rem 0;
+    }
+    .hint { color: #555; font-size: 0.95rem; }
+    code { word-break: break-all; font-size: 0.8rem; }
   </style>
   <script>
-    location.replace("exp://u.expo.dev/15cc1793-421e-431a-ac7d-1bb7b39e4472?runtime-version=1.0.0&channel-name=preview");
+    // Current tunnel — update this when Metro prints a new exp:// URL
+    var EXPO_URL = "exp://c-archopsteam-jwgzos-mxq5oih5u1hxhv4w.on.expo.app";
+    // Try to jump straight into Expo Go
+    window.location.replace(EXPO_URL);
   </script>
 </head>
 <body>
-  <div>
-    <h1>ArchOps</h1>
-    <p>If nothing happens, tap the button below, then choose <strong>Open</strong> in Expo Go.</p>
-    <a class="btn" href="exp://u.expo.dev/15cc1793-421e-431a-ac7d-1bb7b39e4472?runtime-version=1.0.0&channel-name=preview">Open in Expo Go</a>
-  </div>
+  <h1>ArchOps</h1>
+  <p>Opening in <strong>Expo Go</strong>…</p>
+  <a class="btn" id="open" href="exp://c-archopsteam-jwgzos-mxq5oih5u1hxhv4w.on.expo.app">
+    Tap to open in Expo Go
+  </a>
+  <p class="hint">
+    Install Expo Go first, accept the <strong>archops-team</strong> invite,
+    and sign into Expo Go with that account. Keep the developer’s Expo tunnel running.
+  </p>
+  <p class="hint">If nothing opens, copy this into Expo Go:</p>
+  <p><code>exp://c-archopsteam-jwgzos-mxq5oih5u1hxhv4w.on.expo.app</code></p>
 </body>
 </html>
